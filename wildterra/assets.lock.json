@@ -1,0 +1,238 @@
+{
+  "version": 2,
+  "groups": {
+    "audio": {
+      "name": "Sound & Ambience",
+      "order": 50
+    },
+    "character": {
+      "name": "Explorer Character",
+      "order": 10
+    },
+    "environment": {
+      "name": "Environment Props",
+      "order": 40
+    },
+    "vehicles": {
+      "name": "Expedition Vehicles",
+      "order": 20
+    },
+    "wildlife": {
+      "name": "Wildlife",
+      "order": 30
+    }
+  },
+  "bundles": {},
+  "assets": {
+    "assets/audio/bird_1.mp3": {
+      "path": "/manus-storage/game/sha256/652edeeacee04ddd3f65ca809a2ffdf315a8b76bc3f068bccfd6624da0219b26.mp3",
+      "sha256": "sha256:652edeeacee04ddd3f65ca809a2ffdf315a8b76bc3f068bccfd6624da0219b26",
+      "size": 15568,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/bird_2.mp3": {
+      "path": "/manus-storage/game/sha256/c6888094f3dad41d436713f08c9f9fa67bf22dc0697ecb3648b433410fe42dd0.mp3",
+      "sha256": "sha256:c6888094f3dad41d436713f08c9f9fa67bf22dc0697ecb3648b433410fe42dd0",
+      "size": 22751,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/bird_3.mp3": {
+      "path": "/manus-storage/game/sha256/295babb719dc2c3ae971f2afc7853745e7b0e82469b632ffd4bbdd9627c35d93.mp3",
+      "sha256": "sha256:295babb719dc2c3ae971f2afc7853745e7b0e82469b632ffd4bbdd9627c35d93",
+      "size": 30951,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/bird_4.mp3": {
+      "path": "/manus-storage/game/sha256/a3b15a3887325a01bcb2a505210709c83525fcc764e4edae72dda9a81269375e.mp3",
+      "sha256": "sha256:a3b15a3887325a01bcb2a505210709c83525fcc764e4edae72dda9a81269375e",
+      "size": 25070,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/engine_high.mp3": {
+      "path": "/manus-storage/game/sha256/4fe01ec4de4395c1831b93546e613d1fbcae251c842695a2ae4b6b877eb43472.mp3",
+      "sha256": "sha256:4fe01ec4de4395c1831b93546e613d1fbcae251c842695a2ae4b6b877eb43472",
+      "size": 25700,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/engine_low.mp3": {
+      "path": "/manus-storage/game/sha256/cb66050b0417956da303f6df83c6f229f037638a6d0d8164438c28382a8ecd32.mp3",
+      "sha256": "sha256:cb66050b0417956da303f6df83c6f229f037638a6d0d8164438c28382a8ecd32",
+      "size": 16275,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/gallop.mp3": {
+      "path": "/manus-storage/game/sha256/1ebaaaab95004292d426d07f705e61a68316652623a7e028ada9bb898696f60a.mp3",
+      "sha256": "sha256:1ebaaaab95004292d426d07f705e61a68316652623a7e028ada9bb898696f60a",
+      "size": 33159,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/insects_loop.mp3": {
+      "path": "/manus-storage/game/sha256/d669fc1894b0dd2274001894df033ed43d74b34483be4311c622ef4bd21d39d5.mp3",
+      "sha256": "sha256:d669fc1894b0dd2274001894df033ed43d74b34483be4311c622ef4bd21d39d5",
+      "size": 25469,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/rain_loop.mp3": {
+      "path": "/manus-storage/game/sha256/a04485a1a5d8cef4a0b3fbd0cee06c339c5bc6c02572ab8ea7ef9b015c7bfe5e.mp3",
+      "sha256": "sha256:a04485a1a5d8cef4a0b3fbd0cee06c339c5bc6c02572ab8ea7ef9b015c7bfe5e",
+      "size": 52969,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/river_loop.mp3": {
+      "path": "/manus-storage/game/sha256/96fd418f9e1f59cfdd8fbb623f65c13bcf8f32fbe62d2336de1d00c7fe08f84a.mp3",
+      "sha256": "sha256:96fd418f9e1f59cfdd8fbb623f65c13bcf8f32fbe62d2336de1d00c7fe08f84a",
+      "size": 12787,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/shutter.mp3": {
+      "path": "/manus-storage/game/sha256/ea5c04177b657f8bd25434e7bf3bfb680c4153083a9f2225d8ece35979d725f5.mp3",
+      "sha256": "sha256:ea5c04177b657f8bd25434e7bf3bfb680c4153083a9f2225d8ece35979d725f5",
+      "size": 6454,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/splash.mp3": {
+      "path": "/manus-storage/game/sha256/c0f543fb846dd88d990bee231aee8c46127c9e01811b7b8f3aa213d52a93a68a.mp3",
+      "sha256": "sha256:c0f543fb846dd88d990bee231aee8c46127c9e01811b7b8f3aa213d52a93a68a",
+      "size": 12210,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/models/animals/bear_walk.glb": {
+      "path": "/manus-storage/game/sha256/3b6c57fddbcd91ffe6fe62fc9256549c66e35fa30482c527d6b6610c6a05ae55.glb",
+      "sha256": "sha256:3b6c57fddbcd91ffe6fe62fc9256549c66e35fa30482c527d6b6610c6a05ae55",
+      "size": 1528896,
+      "assetType": "model",
+      "groupId": "wildlife"
+    },
+    "assets/models/animals/camel_walk.glb": {
+      "path": "/manus-storage/game/sha256/81ce35b60922637ba4f8876e3430bdff6ca6df339543420609f7e497dd700d52.glb",
+      "sha256": "sha256:81ce35b60922637ba4f8876e3430bdff6ca6df339543420609f7e497dd700d52",
+      "size": 1423820,
+      "assetType": "model",
+      "groupId": "wildlife"
+    },
+    "assets/models/animals/deer_walk.glb": {
+      "path": "/manus-storage/game/sha256/bca00184d8343a939012588994807288db0983cd3c590d04674bceea4dad1e49.glb",
+      "sha256": "sha256:bca00184d8343a939012588994807288db0983cd3c590d04674bceea4dad1e49",
+      "size": 1650096,
+      "assetType": "model",
+      "groupId": "wildlife"
+    },
+    "assets/models/animals/elephant_walk.glb": {
+      "path": "/manus-storage/game/sha256/e1031dbe72526cbe39f426236c78de1b26c14ca64bbd4c63022cc48c2a70a802.glb",
+      "sha256": "sha256:e1031dbe72526cbe39f426236c78de1b26c14ca64bbd4c63022cc48c2a70a802",
+      "size": 1327768,
+      "assetType": "model",
+      "groupId": "wildlife"
+    },
+    "assets/models/animals/giraffe_walk.glb": {
+      "path": "/manus-storage/game/sha256/f492f44fd95a9afa0aa43dd9a35ae1a4f848a5f584a44f89f56d16db9dd639e8.glb",
+      "sha256": "sha256:f492f44fd95a9afa0aa43dd9a35ae1a4f848a5f584a44f89f56d16db9dd639e8",
+      "size": 1548572,
+      "assetType": "model",
+      "groupId": "wildlife"
+    },
+    "assets/models/animals/tiger_walk.glb": {
+      "path": "/manus-storage/game/sha256/2c57cc573ed6658743fbf6459597d30427231e270444dae2b6866bb5637febf9.glb",
+      "sha256": "sha256:2c57cc573ed6658743fbf6459597d30427231e270444dae2b6866bb5637febf9",
+      "size": 1640668,
+      "assetType": "model",
+      "groupId": "wildlife"
+    },
+    "assets/models/animals/zebra_walk.glb": {
+      "path": "/manus-storage/game/sha256/eff8f3fc93e8f6c6aa3cf3fd8a2337ad5c26c825efeec53e17f4931f71f65aca.glb",
+      "sha256": "sha256:eff8f3fc93e8f6c6aa3cf3fd8a2337ad5c26c825efeec53e17f4931f71f65aca",
+      "size": 1786404,
+      "assetType": "model",
+      "groupId": "wildlife"
+    },
+    "assets/models/character/explorer_anim_a.glb": {
+      "path": "/manus-storage/game/sha256/b480963a0de6a5646e2e30c4cd137c32d0d3fd7bba519348e63383d76a223114.glb",
+      "sha256": "sha256:b480963a0de6a5646e2e30c4cd137c32d0d3fd7bba519348e63383d76a223114",
+      "size": 1869548,
+      "assetType": "model",
+      "groupId": "character"
+    },
+    "assets/models/character/explorer_anim_b.glb": {
+      "path": "/manus-storage/game/sha256/9ddd725228e6a40c052aa43528601a80cdf779ac899f55504f16820ac705d5a6.glb",
+      "sha256": "sha256:9ddd725228e6a40c052aa43528601a80cdf779ac899f55504f16820ac705d5a6",
+      "size": 1564928,
+      "assetType": "model",
+      "groupId": "character"
+    },
+    "assets/models/props/acacia.glb": {
+      "path": "/manus-storage/game/sha256/f3057d25b94caba8f3f966c412db0926b41397fe67becf05c835bcf24138bd07.glb",
+      "sha256": "sha256:f3057d25b94caba8f3f966c412db0926b41397fe67becf05c835bcf24138bd07",
+      "size": 1182612,
+      "assetType": "model",
+      "groupId": "environment"
+    },
+    "assets/models/props/camp.glb": {
+      "path": "/manus-storage/game/sha256/4f6967f141704a79d18b5dc887e5482930a5bbf54bc2454deefae146be1af44f.glb",
+      "sha256": "sha256:4f6967f141704a79d18b5dc887e5482930a5bbf54bc2454deefae146be1af44f",
+      "size": 1160708,
+      "assetType": "model",
+      "groupId": "environment"
+    },
+    "assets/models/props/jungletree.glb": {
+      "path": "/manus-storage/game/sha256/a51d5219e0235679e84ec46e43caccb4f3dfaad5e85cf0207d40eca6f65a7be2.glb",
+      "sha256": "sha256:a51d5219e0235679e84ec46e43caccb4f3dfaad5e85cf0207d40eca6f65a7be2",
+      "size": 1242964,
+      "assetType": "model",
+      "groupId": "environment"
+    },
+    "assets/models/props/pine.glb": {
+      "path": "/manus-storage/game/sha256/9632b8990ae9b3831893523fed9e2bcaa7c60a6380394d929b865273bd99aa95.glb",
+      "sha256": "sha256:9632b8990ae9b3831893523fed9e2bcaa7c60a6380394d929b865273bd99aa95",
+      "size": 1037388,
+      "assetType": "model",
+      "groupId": "environment"
+    },
+    "assets/models/props/rock.glb": {
+      "path": "/manus-storage/game/sha256/f468ffdbd5e092ce09ba4690a9b707d9620f5a2b9317f8fb195f0f256e6b075b.glb",
+      "sha256": "sha256:f468ffdbd5e092ce09ba4690a9b707d9620f5a2b9317f8fb195f0f256e6b075b",
+      "size": 1402472,
+      "assetType": "model",
+      "groupId": "environment"
+    },
+    "assets/models/vehicles/atlas.glb": {
+      "path": "/manus-storage/game/sha256/47ded88bcdf078531b00077547b7734e05de283d1a930315ef32a44c3c305872.glb",
+      "sha256": "sha256:47ded88bcdf078531b00077547b7734e05de283d1a930315ef32a44c3c305872",
+      "size": 1096764,
+      "assetType": "model",
+      "groupId": "vehicles"
+    },
+    "assets/models/vehicles/nomad.glb": {
+      "path": "/manus-storage/game/sha256/67e1318fe62d9d1fce6dd9d037e50cab9d5ca8940086a3e7c6207ea5ad96767c.glb",
+      "sha256": "sha256:67e1318fe62d9d1fce6dd9d037e50cab9d5ca8940086a3e7c6207ea5ad96767c",
+      "size": 1137108,
+      "assetType": "model",
+      "groupId": "vehicles"
+    },
+    "assets/models/vehicles/ridgeback.glb": {
+      "path": "/manus-storage/game/sha256/0ad2328a7df97b9b15f482a0bd8e0e7c78eeb72045253bab72aed89189ea10c7.glb",
+      "sha256": "sha256:0ad2328a7df97b9b15f482a0bd8e0e7c78eeb72045253bab72aed89189ea10c7",
+      "size": 1071080,
+      "assetType": "model",
+      "groupId": "vehicles"
+    },
+    "assets/models/vehicles/trailcat.glb": {
+      "path": "/manus-storage/game/sha256/17a96a79283dc181eaf32f6450725c1eedf970371c4d264d41bcbe88ef4fbcdf.glb",
+      "sha256": "sha256:17a96a79283dc181eaf32f6450725c1eedf970371c4d264d41bcbe88ef4fbcdf",
+      "size": 1064812,
+      "assetType": "model",
+      "groupId": "vehicles"
+    }
+  }
+}
