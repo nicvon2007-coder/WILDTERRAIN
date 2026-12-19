@@ -2,35 +2,3 @@ node_modules/
 dist/
 shots/
 /.manus-webdev/preview-identity.json
-# Assets restored from assets.lock.json
-/assets/models/animals/bear_walk.glb
-/assets/models/animals/camel_walk.glb
-/assets/models/animals/deer_walk.glb
-/assets/models/animals/elephant_walk.glb
-/assets/models/animals/giraffe_walk.glb
-/assets/models/animals/tiger_walk.glb
-/assets/models/animals/zebra_walk.glb
-/assets/models/character/explorer_anim_a.glb
-/assets/models/character/explorer_anim_b.glb
-/assets/models/props/acacia.glb
-/assets/models/props/camp.glb
-/assets/models/props/jungletree.glb
-/assets/models/props/pine.glb
-/assets/models/props/rock.glb
-/assets/models/vehicles/atlas.glb
-/assets/models/vehicles/nomad.glb
-/assets/models/vehicles/ridgeback.glb
-/assets/models/vehicles/trailcat.glb
-# Assets restored from assets.lock.json
-/assets/audio/bird_1.mp3
-/assets/audio/bird_2.mp3
-/assets/audio/bird_3.mp3
-/assets/audio/bird_4.mp3
-/assets/audio/engine_high.mp3
-/assets/audio/engine_low.mp3
-/assets/audio/gallop.mp3
-/assets/audio/insects_loop.mp3
-/assets/audio/rain_loop.mp3
-/assets/audio/river_loop.mp3
-/assets/audio/shutter.mp3
-/assets/audio/splash.mp3
